@@ -9,6 +9,8 @@ const CATS = {
     desc: "Textos coletivos em que as turmas tomam posição sobre um tema e fazem pedidos ao mundo." },
   "Reportagens": { slug: "reportagens", cor: "reportagem",
     desc: "Reportagens apuradas pelos alunos do Year 6: pesquisa de campo, gráficos e entrevistas com especialistas." },
+  "Crônicas": { slug: "cronicas", cor: "cronica",
+    desc: "Um fato do dia a dia que vira literatura: as crônicas escritas pelos alunos do Year 6 na unidade Olhares." },
   "Biografias": { slug: "biografias", cor: "biografia",
     desc: "Vidas de paraibanos contadas pelos alunos do Year 6: pesquisa, datas conferidas e escrita em grupo." },
   "Nossos Livros": { slug: "nossos-livros", cor: "livros",
